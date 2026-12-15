@@ -18,7 +18,7 @@ get_time() {
     date '+%Y-%m-%d %H:%M:%S'
 }
 
-# 判断相位（基于袁文同确认的私人节律）
+# 判断相位（基于作者确认的私人节律）
 # 格式：emoji|name|time_range|category
 get_phase() {
     local hour=$1
